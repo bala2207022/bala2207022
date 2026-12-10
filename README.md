@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Balakrishna%20Reddy&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Robotics%20%26%20Data%20Engineer%20%C2%B7%20Seattle%2C%20WA&descAlignY=60&descSize=18" alt="Balakrishna Reddy Channareddy — AI Robotics and Data Engineer, Seattle" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=203A43&height=220&section=header&text=Balakrishna%20Reddy&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=AI%20Robotics%20and%20Data%20Engineer%20-%20Seattle%2C%20WA&descAlignY=60&descSize=18" alt="Balakrishna Reddy Channareddy — AI Robotics and Data Engineer, Seattle" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=2C9CDB&center=true&vCenter=true&width=720&lines=Robotics+%26+teleoperation+data+pipelines;500M%2B+events%2Fmonth+at+Apple+TV%2B;RAG+systems+on+cleaned%2C+verified+data;PySpark+%C2%B7+Airflow+%C2%B7+AWS+%C2%B7+Kafka+%C2%B7+Snowflake" alt="Robotics and teleoperation data pipelines · 500M+ events/month at Apple TV+ · RAG systems on cleaned, verified data"/>
 
